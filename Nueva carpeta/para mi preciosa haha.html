@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/css1.css">
+    <title>Para mi preciosa</title>
+</head>
+<body>
+    <h1>Te amo mucho mi Dome 💘</h1>
+    <div class="contenedor">
+        <div class="envoltura-sobre">
+            <div class="sobre">
+                <div class="carta">
+                    <div class="contenido">
+                        <strong>Querida Dome</strong>
+                        <p>
+                            Mi amoooor quize hacer esta cartita ya sabes yo soy muy malo haciendo manualidades y asi pero bueno te la hago en un pagina web  no sabes lo feliz que me hace hacer esto y mi amor no sabes lo loquito q me tienes por ti solo amemonos demasiado y hagamos las cosas bien para llegar hasta grandes ya casarnos ni sabes cuanto deseo eso y ayer estabamos en llamada no sabes lo feliz que me hacia eso ya extrañaba tus llamadas y el dia q volvimos hablar no sabes lo linda que te veias pero me daba miedo pero bueno ahorita estamos juntos otra vez y me siento enormemente feliz espero que tu igual no sabes cuanto quiero que seas tu y tu este mes q no estuvimos reflexione cambie las cosas ya no quiero ser el inmaduro de antes pero sigo teniendo mis preocupaciones y dudas pero escuchando las dudas se van hay calma pero estoy lejos de ti pienso en que haras estas bien? ya comiste? pienso en muchas cosas desearia tenerte en mis brazos demonos esta oportunidad pero respetemonos que todo sea recicropo porfis y bueno eso queria decirte mi amor yyyy te amo mucho no lo olvides<3
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="corazon"></div>
+            <div class="solapa-derecha"></div>
+            <div class="solapa-izquierda"></div>
+        </div>
+    </div>
+     <!-- 🎵 Música romántica -->
+<audio id="musica" loop>
+  <source src="./music/HASTA LA MUERTE (IVAN CORNEJO) - Eslabon Armado - DEL Records 2022.mp3" type="audio/mpeg">
+</audio>
+<br>
+<!-- 💖 Botón para reproducir -->
+<button id="btnMusica">💞 Reproducir música 💞</button>
+
+<script>
+  const boton = document.getElementById("btnMusica");
+  const musica = document.getElementById("musica");
+
+  boton.addEventListener("click", async () => {
+    try {
+      await musica.play();
+      boton.textContent = "🎶 Sonando...";
+      boton.disabled = true;
+    } catch (e) {
+      console.log("Error al reproducir:", e);
+      boton.textContent = "Error 😢";
+    }
+  });
+</script>
+
+
+     <script src="./java/haha.js"></script>
+</body>
